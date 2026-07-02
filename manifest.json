@@ -1,0 +1,9 @@
+{
+	"id": "tomorrows-daily-note",
+	"name": "Tomorrow's Daily Note",
+	"version": "1.0.0",
+	"minAppVersion": "1.0.0",
+	"description": "Open (or create) the daily note for any date, including future dates, from a quick command or ribbon icon.",
+	"author": "Guus Baggermans",
+	"isDesktopOnly": false
+}

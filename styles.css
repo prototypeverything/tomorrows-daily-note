@@ -1,0 +1,40 @@
+.future-note-modal .modal-content {
+	padding-top: 4px;
+}
+
+.future-note-modal h2 {
+	margin-top: 0;
+	margin-bottom: 16px;
+}
+
+.future-note-grid {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 8px;
+}
+
+.future-note-grid button {
+	width: 100%;
+	white-space: nowrap;
+}
+
+.future-note-grid button.mod-cta {
+	grid-column: span 2;
+}
+
+.future-note-hidden-date-input {
+	position: absolute;
+	width: 0;
+	height: 0;
+	padding: 0;
+	margin: 0;
+	border: none;
+	opacity: 0;
+	pointer-events: none;
+}
+
+@media (max-width: 400px) {
+	.future-note-grid {
+		grid-template-columns: 1fr;
+	}
+}

@@ -1,0 +1,22 @@
+{
+	"name": "tomorrows-daily-note",
+	"version": "1.0.0",
+	"description": "Open or create the daily note for any date, including future dates.",
+	"main": "main.js",
+	"scripts": {
+		"dev": "node esbuild.config.mjs",
+		"build": "node esbuild.config.mjs production"
+	},
+	"license": "MIT",
+	"dependencies": {
+		"obsidian-daily-notes-interface": "^0.9.4"
+	},
+	"devDependencies": {
+		"@types/node": "^20.0.0",
+		"builtin-modules": "^3.3.0",
+		"esbuild": "^0.20.0",
+		"obsidian": "latest",
+		"tslib": "^2.6.0",
+		"typescript": "^5.4.0"
+	}
+}
